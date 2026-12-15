@@ -2,24 +2,29 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Güneş Yapı | Darıca, Gebze, Çayırova Tadilat & Boya Ustası</title>
 <meta name="description" content="Güneş Yapı: Darıca, Gebze, Çayırova ve İstanbul'da anahtar teslim tadilat, boya badana, alçıpan, asma tavan ve fayans. Ücretsiz keşif, 2 yıl işçilik garantisi.">
 <meta name="theme-color" content="#14142b">
+<meta name="color-scheme" content="dark">
 <link rel="icon" href="abc.jpeg">
+<link rel="apple-touch-icon" href="abc.jpeg">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q1116PK4TG"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Q1116PK4TG');</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Güneş Yapı","description":"Darıca, Gebze, Çayırova ve İstanbul'da anahtar teslim tadilat, boya badana, alçıpan, asma tavan ve fayans.","telephone":"+905359859535","email":"mehmetgnes456@gmail.com","url":"https://gunesyapi-insaat.com","areaServed":["Darıca","Gebze","Çayırova","Tuzla","İstanbul","Kocaeli"],"openingHours":["Mo-Sa 08:00-17:00","Su 09:00-16:00"]}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+a,summary,button{-webkit-tap-highlight-color:rgba(243,156,18,.25);touch-action:manipulation}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
 :root{--or:#f39c12;--or2:#e67e22;--ink:#14142b;--card:#1d1d3a;--line:rgba(243,156,18,.25);--mut:#b6b8cb;--wa:#25d366}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--ink);color:#eef0f6;line-height:1.6}
 a{color:inherit}
 img{display:block;max-width:100%}
 h1,h2,h3{line-height:1.25}
-.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
 section{padding:68px 0}
 .alt{background:#18182f}
 .sec{text-align:center;margin-bottom:38px}
@@ -35,7 +40,7 @@ section{padding:68px 0}
 .btn-ghost:hover{background:var(--or);color:var(--ink)}
 .btn-lg{padding:16px 30px;font-size:17px}
 header{position:sticky;top:0;z-index:100;background:rgba(20,20,43,.95);backdrop-filter:blur(10px);border-bottom:2px solid var(--or2)}
-.bar{max-width:1200px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar{max-width:1200px;margin:0 auto;padding:12px max(20px,env(safe-area-inset-right)) 12px max(20px,env(safe-area-inset-left));display:flex;align-items:center;justify-content:space-between;gap:12px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo{width:46px;height:46px;padding:3px;border-radius:10px;background:#fff;object-fit:contain}
 .brand strong{display:block;font-size:19px;font-weight:800;letter-spacing:1px}
@@ -118,27 +123,71 @@ footer .copy{margin-top:20px;font-size:12px;opacity:.6}
 .sticky a:last-child{background:var(--wa)}
 @media(max-width:992px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}.cts{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){
-section{padding:52px 0}
-.hero{padding:58px 0 110px}
-.hbtns .btn{width:100%}
+section{padding:48px 0}
+.sec{margin-bottom:26px}
+.sec h2{font-size:26px}
+.hero{padding:52px 0 104px}
+.hero h1{font-size:clamp(28px,8.2vw,38px)}
+.lead{font-size:16px;margin-bottom:24px}
+.hbtns{flex-direction:column;align-items:stretch}
+.hbtns .btn,.more .btn,.cta .btn{width:100%}
+.btn{padding:14px 20px;font-size:15px}
+.btn-lg{padding:16px 20px;font-size:16px}
 .hc .btn{width:44px;height:44px;padding:0;border-radius:50%}
 .t,.brand small{display:none}
 .brand strong{font-size:17px}
-.trust{margin-top:-44px;gap:10px}
+.trust{margin-top:-40px;gap:10px}
+.trust div{padding:16px 8px}
 .trust strong{font-size:24px}
-.g4{grid-template-columns:repeat(2,1fr);gap:12px}
-.g3,.cts{grid-template-columns:1fr}
-.card{padding:20px 12px}
-.card p{font-size:13px}
-.ico{width:60px;height:60px;font-size:22px}
-.about{padding:32px 20px}
+.trust span{font-size:12px}
+.g4{grid-template-columns:1fr;gap:12px}
+.card{display:grid;grid-template-columns:62px 1fr;column-gap:16px;align-items:start;padding:18px;text-align:left}
+.card .ico{grid-row:1/span 3;width:62px;height:62px;margin:0;font-size:24px;border-radius:16px}
+.card h3{font-size:17px;margin:2px 0 4px}
+.card p{font-size:14px;margin:0 0 8px}
+.card a{justify-self:start;padding:8px 0}
+.steps{grid-template-columns:1fr;gap:22px}
+.step{padding:26px 20px 20px}
+.step p{font-size:15px}
+.cta{padding:36px 0}
+.cta h2{font-size:22px}
+.cta .hbtns{width:100%}
+.g3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;gap:14px;margin:0 -20px;padding:4px 20px 16px;scrollbar-width:none}
+.g3::-webkit-scrollbar{display:none}
+.rv{flex:0 0 84%;scroll-snap-align:start;padding:20px}
+.rv p{font-size:15px}
+.more{margin-top:22px}
+.track{margin-left:20px}
+.slide{flex:0 0 262px}
+.slide img{height:170px}
+details{padding:14px 16px}
+summary{font-size:16px}
+details p,.about p{font-size:15px}
+.about{padding:30px 18px}
+.stats{gap:10px}
 .stats strong{font-size:26px}
-.stats span{font-size:11px}
-.cta .hbtns .btn{flex:1 1 100%}
-.sticky{display:grid}
-body{padding-bottom:56px}
+.stats span{font-size:11px;letter-spacing:.5px}
+.cts{grid-template-columns:1fr;gap:10px}
+.ct{display:grid;grid-template-columns:44px 1fr;column-gap:14px;align-items:center;padding:14px 16px;text-align:left}
+.ct i{grid-row:1/span 2;margin:0;font-size:24px;text-align:center}
+.ct h3{font-size:15px;margin:0}
+.ct span{font-size:14px;text-align:left}
+footer{padding:36px 20px}
+footer a{display:inline-block;margin:4px 10px;padding:6px 0}
+.sticky{display:grid;background:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 }
-@media(prefers-reduced-motion:reduce){.track{animation:none}.slider{overflow-x:auto}}
+@media(hover:none){
+.btn:hover,.card:hover,.ct:hover{transform:none}
+.card:hover{border-color:var(--line)}
+.btn-or:hover{background:var(--or)}
+.btn-ghost:hover{background:transparent;color:var(--or)}
+.track{animation:none}
+.slider{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slider::-webkit-scrollbar{display:none}
+.slide{scroll-snap-align:start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{animation:none}.slider{overflow-x:auto}}
 </style>
 </head>
 <body>
@@ -294,7 +343,7 @@ body{padding-bottom:56px}
 <script>
 // Proje şeridini sonsuz kaydırma için iki kez çoğalt
 const track = document.querySelector('.track');
-track.innerHTML += track.innerHTML;
+if (matchMedia('(hover:hover)').matches) track.innerHTML += track.innerHTML;
 
 // Sayaçlar: görünür olduğunda say (hareket azaltma tercihinde atla)
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
